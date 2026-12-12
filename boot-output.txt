@@ -1,0 +1,19 @@
+SeaBIOS (version 1.16.3-debian-1.16.3-2)
+
+
+iPXE (https://ipxe.org) 00:03.0 CA00 PCI2.10 PnP PMM+1EFCAF00+1EF0AF00 CA00
+
+
+
+Booting from ROM...
+
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+System behaves poorly without PCID support.
+overriding mask for controller 2, vector_base 0
+QNX-8.0 BOOTED - running hello-world:
+HELLO FROM QNX: hello-world is running
+HELLO FROM QNX: sysname=QNX release=8.0.0 version=2026/10/30-09:10:05EDT machine
+=x86pc pid=2
+HELLO-WORLD FINISHED
+Unable to start "sh" (83)

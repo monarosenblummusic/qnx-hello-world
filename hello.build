@@ -1,0 +1,13 @@
+[virtual=x86_64,multiboot] .bootstrap = {
+	startup-x86
+	PATH=/proc/boot:/bin LD_LIBRARY_PATH=/proc/boot:/lib:/usr/lib procnto-smp-instr
+}
+[+script] .script = {
+	display_msg QNX-8.0 BOOTED - running hello-world:
+	hello
+	display_msg HELLO-WORLD FINISHED
+	[+session] sh &
+}
+libc.so
+sh
+hello = ./hello
